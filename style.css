@@ -1,0 +1,39 @@
+body {
+    background-color: rgb(243, 139, 4);
+}
+
+#BTNEQUAL {
+    width: 244px;
+    flex-shrink: 0; 
+}
+    
+.buttons {
+    display: flex;
+    justify-content: center;
+    
+}
+.buttons button {
+        width: 120px;
+        height: 100px;
+        background-color: grey;
+        font-size: 30px;
+    }
+
+.calculator {
+    width: 500px;
+    height: 600px;
+    border: 10px solid black;
+    background-color: rgb(17, 14, 168);
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+#display {
+    width: 450px;
+    height: 100px;
+    display: block;
+    margin: 15px auto 0;
+    border: 5px solid black;
+    background-color: grey;
+    font-size: 40px;
+}
