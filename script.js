@@ -96,18 +96,24 @@ document.getElementById("btn0").onclick=function() {
 document.getElementById("btnPlus").onclick=function() {
     current_operation = "+";
     display.value += "+";
+    start_new_number = false;
 }       
 
 document.getElementById("btnMultiply").onclick=function() {
     current_operation = "×";
     display.value += "×";
+    start_new_number = false;
 }
 
 document.getElementById("btnMinus").onclick=function() {
     current_operation = "−";
     display.value += "−";
+    start_new_number = false;
 }
 document.getElementById("BTNEQUAL").onclick=function() {
+    if (!current_operation) {
+        return;
+    }
     let numbers = display.value.split(current_operation);
     let first = Number(numbers[0]);
     let second = Number(numbers[1]);
@@ -118,19 +124,21 @@ document.getElementById("BTNEQUAL").onclick=function() {
     else if (current_operation === "−") {
         result = first - second;
     }
-    else if (current_operation === "×   n ") {
+    else if (current_operation === "×") {
         result = first * second;
     }
     else if (current_operation === "÷") {
         result = first / second;
     }
     display.value = result;
-    start_new_number = true;    
+    start_new_number = true;
+    current_operation = "";   
 }
 
 document.getElementById("btnDivide").onclick=function() {
     current_operation = "÷";
     display.value += "÷";
+    start_new_number = false;
 }
 
 document.getElementById("btnClear").onclick=function() {
