@@ -157,3 +157,10 @@ document.getElementById("btnMem-").onclick=function() {
 document.getElementById("btnMemRC").onclick=function() {
     display.value = memory;
 }
+
+document.getElementById("btnDot").onclick=function() {
+    if (display.value.includes(".")) {
+        return;
+    }
+    display.value += ".";
+}
