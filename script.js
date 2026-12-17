@@ -155,7 +155,7 @@ document.getElementById("btnMem-").onclick=function() {
 }
 
 document.getElementById("btnMemRC").onclick=function() {
-    display.value = memory;
+    display.value += memory;
 }
 
 document.getElementById("btnDot").onclick=function() {
@@ -163,4 +163,11 @@ document.getElementById("btnDot").onclick=function() {
         return;
     }
     display.value += ".";
+}
+
+document.getElementById("btnBackspace").onclick=function() {
+    display.value = display.value.slice(0, -1);
+    if (display.value === "") {
+        display.value = "0";
+    }
 }
